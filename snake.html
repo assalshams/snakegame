@@ -1,29 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Modern Snake Game</title>
-
-    <link rel="stylesheet" href="style.css">
-
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Emoji Snake</title>
+<link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+<div class="game-container">
+<h1>Emoji Snake</h1>
 
-  <div class="background"></div>
+<div class="top-bar">
+<div>Player: <span id="displayPlayerName">---</span></div>
+<div>Score: <span id="score">0</span></div>
+<div>High Score: <span id="highScore">0</span></div>
+</div>
 
-  <div class="container">
-       <h1>Modern Snake</h1>           
-       <div class="start-box"></div>
-       <canvas id="gameCanvas"></canvas>
- </div>
+<div class="canvas-wrap">
+<canvas id="gameCanvas" width="400" height="400"></canvas>
 
- <script src="script.js"></script>
- 
+<!-- صفحه شروع -->
+<div id="startScreen" class="overlay">
+<div class="card">
+<h2>Ready? 🐍</h2>
+<button id="startBtn">Start Game</button>
+<button id="changePlayerBtn" class="secondary-btn">Change Player</button>
+</div>
+</div>
+
+<!-- صفحه باخت -->
+<div id="gameOverScreen" class="overlay hidden">
+<div class="card game-over-card">
+<h2 class="game-over-text">GAME OVER 💀</h2>
+<div class="stats">
+<p>Score: <span id="finalScore">0</span></p>
+</div>
+<button id="restartBtn">Try Again 🔄</button>
+</div>
+</div>
+</div>
+
+<p class="hint">Use Arrow Keys to Move</p>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
+
+
+
+
+
+
 
